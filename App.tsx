@@ -1,11 +1,14 @@
 import { StatusBar } from 'expo-status-bar';
-import { StyleSheet, Text, View } from 'react-native';
+import { Button, StyleSheet, Text, View } from 'react-native';
 
 export default function App() {
   return (
     <View style={styles.container}>
       <Text>Open up App.tsx to start working on your app!</Text>
+      <Text>Lebron James is the Goat</Text>
+      <Text>Go Lakers!</Text>
       <StatusBar style="auto" />
+      <Button title="Press me" onPress={() => alert('Button pressed!')} />
     </View>
   );
 }
